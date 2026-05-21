@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">StudentHousingApp</string>
+    <string-array name="roles">
+        <item>Student</item>
+        <item>Provider/Landlord</item>
+    </string-array>
+    <string-array name="locations">
+        <item>All Locations</item>
+        <item>Gaborone West</item>
+        <item>Block 6</item>
+        <item>Tlokweng</item>
+        <item>Phakalane</item>
+        <item>Broadhurst</item>
+        <item>Phase 2</item>
+        <item>Mogoditshane</item>
+    </string-array>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "109032667987",
+    "project_id": "studenthousingapp-61da8",
+    "storage_bucket": "studenthousingapp-61da8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109032667987:android:f964e6105908d67b757fa6",
+        "android_client_info": {
+          "package_name": "com.example.studenthousingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHk2cAi9pT6HYYrJ6lgfBZ8ObG9avBGc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
